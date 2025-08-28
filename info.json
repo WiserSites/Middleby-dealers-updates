@@ -1,0 +1,13 @@
+{
+    "name" : "Middleby dealers",
+    "version" : "0.0.8",
+    "requires" : "3.2",
+    "tested" : "5.8",
+    "upgrade_notice" : "Here's why you should upgrade...",
+    "author" : "WiserSites",
+	"author_homepage" : "https://wisersites.com/",
+    "download_url" : "https://bitbucket.org/wisersites/middleby-dealers-updates/downloads/middleby-dealers_v0.0.8.zip",
+    "sections" : {
+        "description" : "Middleby dealers is the most complete Dealers plugin for WordPress."
+    }
+}
